@@ -1,0 +1,42 @@
+ชื่อม็อด / Title (ใช้ตัวอังกฤษเท่านั้น)
+Thai Translation
+
+
+--------------------------------------------------------------- คำอธิบาย / Description
+
+*** ต้องลงฟอนต์ไทยก่อน ไม่งั้นจะขึ้น ???? ทั้งเกม ***
+โหลดไฟล์เดียว AoE2-Thai-Font.bat: [ใส่ลิงก์ตรงนี้]
+
+แปล Age of Empires II: DE เป็นไทย ( multiplayer only ) แคมเปญยังเป็นอังกฤษ
+- ชื่อยูนิตและอาคารคงเป็นอังกฤษ จะได้คุยกับผู้เล่นอื่นรู้เรื่อง
+- แปลแล้ว: ในแมตช์ (คำอธิบาย เทคโนโลยี คำสั่ง ข้อความแจ้งเตือน), ผังเทคโนโลยีและหน้าเผ่า, เมนู การตั้งค่า ล็อบบี้
+- ยังเป็นอังกฤษ: แคมเปญ, ชื่อแผนที่/โหมด/DLC, ตัวสร้างฉาก และข้อความเทคนิคบางส่วน
+
+วิธีใช้
+1. กด Subscribe ม็อดนี้
+2. ปิดเกม โหลด AoE2-Thai-Font.bat จากลิงก์ข้างบน แล้วดับเบิลคลิก (ถ้า Windows เตือน กด More info แล้ว Run anyway)
+3. ตั้งภาษาเกมเป็น English แล้วเปิดเกม
+
+เกมอัปเดตแล้วขึ้น ????, หรืออยากถอนฟอนต์ออก: เปิดไฟล์เดิมซ้ำ แล้วเลือกได้
+เจอคำแปลแปลก ๆ หรือข้อความล้นกรอบ แจ้งได้เลย
+
+ร่างแรกแปลโดยใช้ AI ช่วย แล้วปรับคำโดยผู้ทำม็อด
+
+
+*** YOU NEED THE THAI FONT INSTALLER, otherwise all Thai text shows as ???? ***
+One small file, AoE2-Thai-Font.bat: [PUT LINK HERE]
+
+Thai translation of Age of Empires II: DE ( multiplayer only ). Campaigns stay in English.
+- Unit and building names stay in English, so everyone uses the same names
+- Translated: in-match text (descriptions, technologies, commands, notifications), tech tree and civilization pages, menus, settings, lobby
+- Still English: campaigns, map/mode/DLC names, scenario editor and some technical messages
+
+How to use
+1. Subscribe to this mod.
+2. Close the game, download AoE2-Thai-Font.bat from the link above and double-click it. (If Windows warns you: More info, then Run anyway.)
+3. Set the game language to English and start the game.
+
+If Thai turns into ???? after a game update, or to remove the font, run the same file again and choose.
+
+First draft made with AI assistance, then edited by the mod author.
+Thai letters: Trirong and Sarabun by Cadson Demak (SIL OFL 1.1). Fan-made, not affiliated with or endorsed by Microsoft.
